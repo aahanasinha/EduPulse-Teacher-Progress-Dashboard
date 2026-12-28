@@ -82,3 +82,5 @@ This is a recruitment prototype using static fictional data. A production versio
 ## Verification
 
 Seven automated unit tests pass. A production build was also exercised in headless Chromium at desktop and mobile viewport sizes: initial render, source-data counts, CSV download, class/week filtering, student search and drill-down, topic and chart drill-down, mobile navigation, and no horizontal page overflow or JavaScript runtime errors. Vite reports a non-blocking bundle-size warning due to charting dependencies.
+Repository link
+https://github.com/aahanasinha/EduPulse-Teacher-Progress-Dashboard.git
